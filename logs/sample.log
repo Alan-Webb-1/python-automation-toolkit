@@ -1,0 +1,5 @@
+2026-07-09 10:15:32 INFO User alan logged in
+2026-07-09 10:16:05 ERROR Failed login attempt for user bob
+2026-07-09 10:17:44 WARNING Disk space low
+2026-07-09 10:20:11 ERROR Database connection failed
+2026-07-09 10:22:08 INFO User julia logged out

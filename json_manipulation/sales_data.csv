@@ -1,0 +1,9 @@
+sale_id,date,product,category,region,units_sold,unit_price
+1001,2026-06-01,Laptop,Electronics,North,3,900.0
+1002,2026-06-02,Desk Chair,Furniture,South,5,180.0
+1003,2026-06-03,Monitor,Electronics,East,4,300.0
+1004,2026-06-04,Standing Desk,Furniture,West,2,450.0
+1005,2026-06-05,Keyboard,Electronics,North,10,75.0
+1006,2026-06-07,Printer,Office Equipment,South,3,250.0
+1007,2026-06-10,Laptop,Electronics,East,2,900.0
+1008,2026-06-12,Desk Chair,Furniture,West,6,180.0
